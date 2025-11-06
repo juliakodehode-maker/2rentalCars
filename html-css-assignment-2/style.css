@@ -1,0 +1,101 @@
+/* font Lexend Deca */
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Lexend+Deca:wght@100..900&family=Libre+Baskerville:wght@400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+
+/* font Big Shoulders Display  */
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Lexend+Deca:wght@100..900&family=Libre+Baskerville:wght@400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+
+
+/* Default the margin and padding*/
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: hsl(0, 0%, 95%);
+    Font-size: 15px;
+}
+
+.cars3{
+    height: fit-content;
+    width: fit-content;
+    display: flex;
+    flex-direction: row;
+    margin-top: 100px;
+    opacity: 0.95;
+   
+    
+}
+
+.container{
+    height: 450px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+   
+}
+.icon{
+    width: 65px;
+    height: 40px;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+p{
+    color: hsla(0, 0%, 100%, 0.75);
+    line-height: 1.6;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 20px;
+}
+h1{
+    color: hsl(0, 0%, 95%);
+    font-family: "Big Shoulders", sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    margin-left: 20px;
+    margin-top: 40px;
+}
+
+button{
+    background-color: hsl(0, 0%, 95%);
+    font-size: 15px;
+    padding: 15px;
+    margin-left: 20px;
+    margin-top: 90px;
+    border: none;
+    border-radius: 30px;
+    width: 60%;
+    opacity: 0.95;
+}
+#button1{
+    color:hsl(31, 77%, 52%); 
+}
+#button2{
+    color: hsl(184, 100%, 22%);
+}
+#button3{
+    color: hsl(179, 100%, 13%);
+}
+p, button{
+    font-family: "Lexend Deca",sans-serif;
+    font-weight: 400;
+}
+
+.sedan {
+    background-color: hsl(31, 77%, 52%);
+    border-radius: 10px 0 0 10px ;
+}
+.suvs {
+    background-color: hsl(184, 100%, 22%)
+}
+.luxury{
+    background-color: hsl(179, 100%, 13%);
+    border-radius:  0 10px 10px 0;
+
+}
